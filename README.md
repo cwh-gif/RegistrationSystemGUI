@@ -1,1 +1,1 @@
-A JavaSwing course registration system with user friendly GUI interfaces
+A Java based course registration system with user friendly GUI interfaces
